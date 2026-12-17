@@ -4,7 +4,7 @@
 > through each step. Instead of a full write-up per challenge, this is a compact walkthrough
 > grouped by technique.
 
-**Platform:** CyberChallenge Italy · **Category:** Web Security
+**Platform:** CyberChallenge.IT · **Category:** Web Security
 
 ---
 
