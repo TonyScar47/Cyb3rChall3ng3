@@ -12,7 +12,7 @@ Flag format: `<company_name>`.
 
 A live WHOIS lookup on `libero.it` shows modern management details (e.g., `Reevo s.p.a.` under registrar tag `IOL-REG`). However, the challenge targets the historical managing registrar of the domain.
 
-Commercial WHOIS intelligence platforms like **DomainTools** archive past domain records, but lock timeline data behind paywalls. Because these lookup profile URLs follow predictable paths (`[https://whois.domaintools.com/](https://whois.domaintools.com/)<domain>`), we can use the **Wayback Machine (Internet Archive)** to inspect historical web snapshots of past WHOIS queries completely for free.
+Commercial WHOIS intelligence platforms like **DomainTools** archive past domain records, but lock timeline data behind paywalls. Because these lookup profile URLs follow predictable paths (`https://whois.domaintools.com/<domain>`), we can use the **Wayback Machine (Internet Archive)** to inspect historical web snapshots of past WHOIS queries completely for free.
 
 ## Solution, step by step
 

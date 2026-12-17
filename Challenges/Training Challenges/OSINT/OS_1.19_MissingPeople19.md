@@ -15,7 +15,7 @@ With Anthony's mother identified as **Theresa Ginnetti** in the preceding challe
 ## Solution, step by step
 
 1. Search Google for **`"Theresa Ginnetti"`**.
-2. Click the top search result leading to the memorial obituary page: `[https://www.maederquinttiberi.com/obituary/4646702](https://www.maederquinttiberi.com/obituary/4646702)`.
+2. Click the top search result leading to the memorial obituary page: `https://www.maederquinttiberi.com/obituary/4646702`.
 3. Locate the recorded date of death on the obituary notice (**December 11, 2007**).
 4. Format the extracted date according to the required `YYYY/MM/DD` syntax (`2007/12/11`).
 

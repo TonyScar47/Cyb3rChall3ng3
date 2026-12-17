@@ -22,7 +22,7 @@ Using the target's full name (*Anthony Michael Ginnetti*) and previously discove
 #    https://www.facebook.com/<discovered_username>
 ```
 
-> Pay close attention to the flag format in this challenge: unlike previous tasks, the description example (`[https://www.facebook.com/USERNAME](https://www.facebook.com/USERNAME)`) omits a trailing slash.
+> Pay close attention to the flag format in this challenge: unlike previous tasks, the description example (`https://www.facebook.com/USERNAME`) omits a trailing slash.
 
 ## Flag
 

@@ -8,7 +8,7 @@ The challenge asks to find the numeric Facebook profile ID for Anthony Ginnetti.
 
 ## Recon
 
-Navigating to the target profile (`[https://www.facebook.com/KrzWhtboy/](https://www.facebook.com/KrzWhtboy/)`) reveals that the account uses a custom vanity URL. The numeric profile ID is obscured in the browser address bar and is not explicitly displayed on the rendered front-end profile layout.
+Navigating to the target profile (`https://www.facebook.com/KrzWhtboy/`) reveals that the account uses a custom vanity URL. The numeric profile ID is obscured in the browser address bar and is not explicitly displayed on the rendered front-end profile layout.
 
 ## Exploit, step by step
 

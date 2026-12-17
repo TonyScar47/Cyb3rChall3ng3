@@ -63,5 +63,5 @@ Wrapping the host software name in the flag wrapper produces the final solution.
 
 ## What I learned
 
-* **Trace the entire redirect chain:** Relying solely on `curl -I [https://libero.it](https://libero.it)` (without `-L`) would only show the initial `nginx` redirector, leading to a false flag. The `-L` flag ensures you reach the origin server returning HTTP `200`.
+* **Trace the entire redirect chain:** Relying solely on `curl -I https://libero.it` (without `-L`) would only show the initial `nginx` redirector, leading to a false flag. The `-L` flag ensures you reach the origin server returning HTTP `200`.
 * **Reverse proxies vs origin servers:** Modern web architectures often place reverse proxies or edge CDNs (Nginx, CloudFront) in front of legacy application servers (Apache). In web infrastructure profiling, the server delivering the final application payload is the primary host target.

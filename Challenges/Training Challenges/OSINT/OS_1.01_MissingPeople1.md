@@ -8,7 +8,7 @@ First challenge in a 19-part OSINT series regarding a former missing person case
 
 ## Recon
 
-The challenge description links to an `archive.md` snapshot (`[https://archive.md/3yFWg](https://archive.md/3yFWg)`).
+The challenge description links to an `archive.md` snapshot (`https://archive.md/3yFWg`).
 The attached `OSINT Challenges - README.pdf` specifies strict rules: purely passive OSINT, no interaction with targets or relatives, no active hacking, and respect for privacy.
 
 ## Solution, step by step

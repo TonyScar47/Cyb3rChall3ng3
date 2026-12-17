@@ -4,11 +4,11 @@
 
 ## Problem description
 
-The challenge requires finding the official website (`.com` domain extension) of the company where Anthony started working in 2018. The flag format requires the full URL (`[https://www.WEBSITENAME.com/](https://www.WEBSITENAME.com/)`).
+The challenge requires finding the official website (`.com` domain extension) of the company where Anthony started working in 2018. The flag format requires the full URL (`https://www.WEBSITENAME.com/`).
 
 ## Recon
 
-In the previous step (`OS_1.04`), Anthony Ginnetti's Facebook profile (`[https://www.facebook.com/KrzWhtboy/](https://www.facebook.com/KrzWhtboy/)`) listed the following entry under his **Work** details:
+In the previous step (`OS_1.04`), Anthony Ginnetti's Facebook profile (`https://www.facebook.com/KrzWhtboy/`) listed the following entry under his **Work** details:
 
 * **Tim Hortons Cafe and Bake Shop**: Barista (*March 21, 2018 – Present*)
 * **Cobblestone Auto Spa, Car Wash**: Cashier (*September 2016 – Present*)
@@ -23,7 +23,7 @@ The target company associated with 2018 is **Tim Hortons**.
 # 3. Locate the official .com web domain for Tim Hortons: https://www.timhortons.com/
 ```
 
-> Ensure the exact formatting requested (`[https://www.WEBSITENAME.com/](https://www.WEBSITENAME.com/)`) is used, including the `https://`, `www.`, `.com`, and the trailing slash `/`.
+> Ensure the exact formatting requested (`https://www.WEBSITENAME.com/`) is used, including the `https://`, `www.`, `.com`, and the trailing slash `/`.
 
 ## Flag
 
