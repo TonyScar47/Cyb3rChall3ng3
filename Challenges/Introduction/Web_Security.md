@@ -2,7 +2,7 @@
 
 > **Foundations series.** These are the introductory challenges: the platform walks you
 > through each step. Instead of a full write-up per challenge, this is a compact walkthrough
-> grouped by technique
+> grouped by technique.
 
 **Platform:** CyberChallenge Italy · **Category:** Web Security
 
