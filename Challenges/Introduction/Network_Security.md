@@ -4,9 +4,6 @@
 > captured traffic (`.pcap` / `.pcapng`). Rather than solving each capture by hand, I consolidated
 > the extraction techniques into a single carver — [`scalper.py`](./scalper.py) — so this
 > walkthrough is organized around *what the tool does*, layer by layer.
->
-> For the reasoned, in-depth write-ups (including the harder network-forensics track) see the
-> [`training/`](../training) section.
 
 **Platform:** CyberChallenge Italy · **Category:** Network Security / Traffic Forensics
 
