@@ -2,9 +2,9 @@
 
 > **Foundations series.** These are the introductory challenges: the platform walks you
 > through each step. Instead of a full write-up per challenge, this is a compact walkthrough
-> grouped by technique
+> grouped by technique.
 
-**Platform:** CyberChallenge Italy · **Category:** Cryptography
+**Platform:** CyberChallenge.IT · **Category:** Cryptography
 
 ---
 
@@ -24,7 +24,7 @@
 | 05 | Tiny keyspace ⇒ brute force is trivial | Single-byte XOR → try all 256 keys, keep the printable output |
 | 06 | Reusing a keystream breaks the cipher (crib dragging) | Many-time pad: recover the keystream from one known-plaintext line, apply it to every line |
 
-The core of #06 — recover the keystream from a crib, then decrypt everything with it
+The core of #06 — recover the keystream from a crib, then decrypt everything with it:
 
 ```python
 ks = xor(c1, p1_known.encode())        
@@ -77,3 +77,5 @@ while True:
 ```
 
 ---
+
+> Challenge **09** is not documented here.
