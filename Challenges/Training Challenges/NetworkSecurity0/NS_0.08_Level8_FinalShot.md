@@ -214,7 +214,7 @@ and node1 (gate 3 ok). No MASQUERADE, no DNAT: just routing.
 ## Flag
 
 ```
-CCIT{level8_th3finalsh0t*******}
+CCIT{****************}
 ```
 
 ## What I learned
