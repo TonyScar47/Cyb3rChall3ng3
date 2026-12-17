@@ -72,7 +72,7 @@ Ordered by index, the pieces are:
 Concatenated:
 
 ```
-CCIT{ipv-4_a_n3w_b3autiful_standard}
+CCIT{**v-4_a_*3*_*3*******_********}
 ```
 
 "IPv-4, a new beautiful standard", matching the opening brag.
