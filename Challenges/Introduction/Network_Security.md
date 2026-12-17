@@ -1,9 +1,8 @@
 # Introduction — Network Security
 
 > **Foundations series.** These are the introductory challenges: network-forensics puzzles on
-> captured traffic (`.pcap` / `.pcapng`). Rather than solving each capture by hand, I consolidated
-> the extraction techniques into a single carver — [`scalper.py`](./scalper.py) — so this
-> walkthrough is organized around *what the tool does*, layer by layer.
+> captured traffic (`.pcap` / `.pcapng`). Instead of a full write-up per challenge, this is a
+> compact walkthrough organized by where the flag hides, one layer at a time.
 
 **Platform:** CyberChallenge Italy · **Category:** Network Security / Traffic Forensics
 
@@ -75,20 +74,4 @@ tshark -r capture.pcapng --export-objects http,extracted_objects/
 
 ---
 
-## The unified solver
-
-Instead of five separate one-offs, [`scalper.py`](./scalper.py) runs all layers in sequence on a
-single capture:
-
-```bash
-python scalper.py capture.pcapng [keys.txt]
-```
-
-It carves HTTP objects, optionally decrypts TLS with a keylog, decompresses gzip payloads, reads
-pcapng comments, and regex-scans raw bytes — reporting any flag it finds at any layer.
-
-> **Honest note:** the only artifact I preserved for this track is the solver, so challenges
-> **02, 04, and 07** aren't reconstructed here — the script doesn't encode a distinct step for
-> them, and I'd rather leave a gap than invent a solution I can't verify.
-
----
+> Challenges **02, 04 and 07** are not documented here.
