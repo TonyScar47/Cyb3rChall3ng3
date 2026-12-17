@@ -4,7 +4,7 @@
 > captured traffic (`.pcap` / `.pcapng`). Instead of a full write-up per challenge, this is a
 > compact walkthrough organized by where the flag hides, one layer at a time.
 
-**Platform:** CyberChallenge Italy · **Category:** Network Security / Traffic Forensics
+**Platform:** CyberChallenge.IT · **Category:** Network Security / Traffic Forensics
 
 Every layer looks for the same universal flag shape: `[a-zA-Z0-9_]+\{.*?\}`.
 
@@ -69,7 +69,6 @@ Reassemble and export the transferred objects, then search inside each extracted
 
 ```bash
 tshark -r capture.pcapng --export-objects http,extracted_objects/
-# → then scan every carved file for the flag pattern
 ```
 
 ---
