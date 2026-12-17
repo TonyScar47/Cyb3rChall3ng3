@@ -25,7 +25,6 @@
 | 06 | Reusing a keystream breaks the cipher (crib dragging) | Many-time pad: recover the keystream from one known-plaintext line, apply it to every line |
 
 The core of #06 — recover the keystream from a crib, then decrypt everything with it
-(full script: [`crypto06.py`](./crypto06.py)):
 
 ```python
 ks = xor(c1, p1_known.encode())        
@@ -55,7 +54,6 @@ null IV, and straight `decrypt` for the ChaCha20 stream.
 Pick `(a, A = g^a mod p)`, receive `B`, compute the shared secret `s = B^a mod p`,
 derive the AES key from it, then decrypt the ciphertext (try key lengths 16/24/32).
 *Concept:* asymmetric key agreement feeding a symmetric cipher.
-Full script: [`crypto13.py`](./crypto13.py).
 
 ```python
 shared = pow(B, a, p)                                   
@@ -70,7 +68,6 @@ An interactive `pwntools` solver that parses each server prompt and replies auto
 hashes (SHA family / MD5 / SHA3), HMAC, DSA key attributes (`p, q, g, x, y`), and
 prime generation / primality checks.
 *Concept:* combine prompt parsing with a crypto library to automate a multi-round challenge.
-Full script: [`crypto14.py`](./crypto14.py).
 
 ```python
 while True:
