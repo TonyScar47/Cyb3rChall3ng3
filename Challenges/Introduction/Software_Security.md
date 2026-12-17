@@ -2,9 +2,9 @@
 
 > **Foundations series.** These are the introductory challenges: the platform walks you
 > through each step. Instead of a full write-up per challenge, this is a compact walkthrough
-> grouped by technique
+> grouped by technique.
 
-**Platform:** CyberChallenge Italy · **Category:** Software Security / Reverse Engineering
+**Platform:** CyberChallenge.IT · **Category:** Software Security / Reverse Engineering
 
 ---
 
@@ -77,7 +77,7 @@ r.sendline(hex(exe.symbols[func]).encode())
 
 **20 — Shellcode injection.**
 The final step: the program executes attacker-supplied bytes, so we assemble `/bin/sh`
-shellcode, send it, and read the flag from the shell we just spawned
+shellcode, send it, and read the flag from the shell we just spawned:
 
 ```python
 context.arch = 'x86_64'
