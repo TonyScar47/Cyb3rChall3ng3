@@ -3,8 +3,6 @@
 > **Foundations series.** These are the introductory challenges: the platform walks you
 > through each step. Instead of a full write-up per challenge, this is a compact walkthrough
 > grouped by technique
->
-> For the reasoned, in-depth write-ups see the [`training/`](../training) section.
 
 **Platform:** CyberChallenge Italy · **Category:** Software Security / Reverse Engineering
 
